@@ -1,0 +1,30 @@
+{
+  "name": "cheers-aggregate-app",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "复刻第三方聚合 App：B站/抖音/红果漫剧聚合（Vite6 + Vue3.6 Vapor + Tailwind4 + Capacitor）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host",
+    "cap:sync": "cap sync android",
+    "cap:open": "cap open android",
+    "apk:local": "bash scripts/build-apk.sh"
+  },
+  "dependencies": {
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/status-bar": "^9.0.2",
+    "vue": "3.6.0-rc.19",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/cli": "^9.1.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "tailwindcss": "^4.3.5",
+    "vite": "6.4.6"
+  }
+}
