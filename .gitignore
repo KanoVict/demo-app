@@ -6,3 +6,6 @@ ios/
 *.log
 # 冒烟测试产物
 smoke/
+# 会话归档与 APK 产物
+验证/
+apk/
